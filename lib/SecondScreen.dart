@@ -36,7 +36,7 @@ class SecondScreen extends StatelessWidget {
             ),
             SizedBox(height: 20),
             Text(
-              'Это второе окно данил пидор',
+              'Это не 2 окно данил так же пидор',
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 18, color: Colors.grey[700]),
             ),
